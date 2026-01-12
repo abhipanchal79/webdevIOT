@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IOT Control Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Using Font Awesome for icons (optional but looks good) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Login Section -->
+    <div id="login-container" class="container">
+        <div class="login-box">
+            <h2>Welcome Back</h2>
+            <p>Please login to your account</p>
+            <form id="login-form">
+                <div class="input-group">
+                    <input type="text" id="username" placeholder="Username" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn-login">Login</button>
+                <div id="error-message" class="error hidden">Invalid Username or Password</div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Main Dashboard Section (Hidden by default) -->
+    <div id="dashboard-container" class="container hidden">
+        <div class="dashboard-box">
+            <div class="header">
+                <h2>Device Control</h2>
+                <button id="logout-btn" class="btn-logout">Logout</button>
+            </div>
+            
+            <div class="control-panel">
+                <div class="device-card">
+                    <div class="icon">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+                    <h3>Smart Light</h3>
+                    <p>Status: <span id="status-text">OFF</span></p>
+                    
+                    <!-- Toggle Button -->
+                    <button id="toggle-btn" class="toggle-btn">
+                        <div class="knob"></div>
+                        <span class="label-on">ON</span>
+                        <span class="label-off">OFF</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
